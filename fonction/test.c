@@ -49,9 +49,18 @@ int carre(int nb){
     return res;
 }
 
+void carre2(int *nb){
+    *nb =(*nb)*(*nb);
+}
+
 int main() {
 
     int a,b=2;
     a=carre(b);
     printf("a est egale a : %d \n", a);
+
+    int z=2;
+    carre2(&z);
+    printf("z est egale a : %d \n", z);
+
 }
