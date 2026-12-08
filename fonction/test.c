@@ -17,7 +17,6 @@ float factorielle(float val1){
     for(i=1;i<=val1;i++){
         fact=fact*i;
     }
-
     return fact;
 }
 
