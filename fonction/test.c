@@ -1,0 +1,53 @@
+#include<stdio.h>
+#include<string.h>
+
+float puissance(float valeur1, int valeur2){
+    float resultat = valeur1;
+    int i=0;
+    for(i=0; i<valeur2; i++){
+        resultat= resultat*valeur1;
+    }
+    return resultat;
+
+}
+
+float factorielle(float val1){
+    int i;
+    float fact= 1;
+    for(i=1;i<=val1;i++){
+        fact=fact*i;
+    }
+
+    return fact;
+}
+
+
+
+float moyenne(float tab[], int taille) {
+    int i;
+    float somme = 0;
+    float moy;
+
+    for (i = 0; i < taille; i++) {
+        somme = somme + tab[i];
+    }
+
+    moy = somme / taille;
+    return moy;
+}
+
+int sum(int *t, int n) {
+    int res = 0;
+    for (int i = 0; i < n; i++) {
+        res += t[i];
+    }
+    return res;
+}
+
+
+int main() {
+    int tab[5]={1,2,3,4,5};
+    int somme=sum(tab,5);
+    printf("somme : %d \n", somme);
+    return 0;
+}
