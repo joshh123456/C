@@ -21,7 +21,6 @@ float factorielle(float val1){
 }
 
 
-
 float moyenne(float tab[], int taille) {
     int i;
     float somme = 0;
@@ -44,9 +43,15 @@ int sum(int *t, int n) {
 }
 
 
+int carre(int nb){
+    int res;
+    res=nb*nb;
+    return res;
+}
+
 int main() {
-    int tab[5]={1,2,3,4,5};
-    int somme=sum(tab,5);
-    printf("somme : %d \n", somme);
-    return 0;
+
+    int a,b=2;
+    a=carre(b);
+    printf("a est egale a : %d \n", a);
 }
