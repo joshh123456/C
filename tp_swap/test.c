@@ -9,9 +9,8 @@ void swap(int *a, int *b) {
 void en_majuscule(char *ch){
     while (*ch != '\0')
     {
-        if (*ch >= 'a' && *ch <= 'z')
-        {
-            *ch = *ch - 'a' + 'A';
+        if (*ch >= 'a'&& *ch <= 'z'){
+            *ch = *ch- 'a' +'A';
         }
         ch++;
     }
@@ -19,7 +18,11 @@ void en_majuscule(char *ch){
 
 
 int main() {
-    char phrases[]= "bonjour";
+    char phrases[50];
+
+    printf("entrez une phrases \n");
+    fgets(phrases, sizeof(phrases), stdin);
+
 
     en_majuscule(phrases);
 
