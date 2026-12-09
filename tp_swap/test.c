@@ -6,14 +6,23 @@ void swap(int *a, int *b) {
     *b = c;
 }
 
+void en_majuscule(char *ch){
+    while (*ch != '\0')
+    {
+        if (*ch >= 'a' && *ch <= 'z')
+        {
+            *ch = *ch - 'a' + 'A';
+        }
+        ch++;
+    }
+}
+
+
 int main() {
-    int a = 10;
-    int b = 5;
+    char phrases[]= "bonjour";
 
-    swap(&a, &b);
+    en_majuscule(phrases);
 
-    printf("Valeur de a : %d\n", a);
-    printf("Valeur de b : %d\n", b);
-
+    printf("%s\n", phrases);
     return 0;
 }
