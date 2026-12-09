@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+/* 
 void swap(int *a, int *b) {
     int c = *a;
     *a = *b;
@@ -16,7 +17,7 @@ void en_majuscule(char *ch){
     }
 }
 
-int compter(int *tab,int nb, int longueur){
+void compter(int *tab,int nb, int longueur){
     int compteur = 0;
     for(int i=0; i<longueur; i++){
         if(nb==tab[i]){
@@ -26,10 +27,41 @@ int compter(int *tab,int nb, int longueur){
     return compteur;
 
 }
+ */
+
+
+
+void inverser(int *tab, int longueur) {
+    int temp;
+
+    for (int i = 0; i < longueur / 2; i++) {
+        temp = tab[i];
+        tab[i] = tab[longueur - i - 1];
+        tab[longueur - i - 1] = temp;
+    }
+}
 
 
 
 int main(){
+    int tab[10]={1,2,3,4,5,6,7,8,9};
+    
+    inverser(tab,9);
+
+    printf("ls tableau invers est : ");
+
+    for (int i = 0; i < 10; i++) {
+        printf("%d ", tab[i]);
+    }
+
+    printf("\n");
+
+    return 0;
+}
+
+
+/* 
+int main_compter(){
     int tab[5];
     int a;
     int nb = 2;
@@ -49,7 +81,7 @@ int main(){
 }
 
 
-int main2() {
+int main_enmajuscule() {
     char phrases[50];
 
     printf("entrez une phrases \n");
@@ -61,3 +93,5 @@ int main2() {
     printf("%s\n", phrases);
     return 0;
 }
+
+ */
